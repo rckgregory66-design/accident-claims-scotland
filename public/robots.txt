@@ -16,11 +16,9 @@ User-agent: Google-Extended
 Allow: /
 
 # Crawlers used mainly to collect model-training data: blocked
-User-agent: GPTBot
 User-agent: CCBot
 User-agent: Meta-ExternalAgent
 User-agent: Diffbot
-User-agent: ClaudeBot
 User-agent: anthropic-ai
 User-agent: Applebot-Extended
 User-agent: Bytespider
@@ -32,3 +30,8 @@ User-agent: *
 Allow: /
 
 Sitemap: https://accident-claims-scotland.com/sitemap.xml
+
+# 1 Dec 2026: Rick chose to allow AI model training by these crawlers so the firm is recognised in AI answers.
+User-agent: GPTBot
+User-agent: ClaudeBot
+Allow: /
