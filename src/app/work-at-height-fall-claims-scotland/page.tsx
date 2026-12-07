@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import ClaimPageTemplate from "@/components/ClaimPageTemplate";
 
 export const metadata: Metadata = {
-  title: "Fall From Height at Work Claims Scotland — Ladders, Scaffolds & Roofs",
+  title: "Fall From Height at Work Claims in Scotland: Ladders, Roofs",
   description:
     "Information on falls from height at work in Scotland: the Work at Height Regulations 2005, employer duties, evidence, HSE reporting and time limits.",
   alternates: { canonical: "/work-at-height-fall-claims-scotland" },

@@ -2,12 +2,12 @@ import type { Metadata } from "next";
 import ClaimPageTemplate from "@/components/ClaimPageTemplate";
 
 export const metadata: Metadata = {
-  title: "Personal Injury Claim Time Limits Scotland | Three Year Limitation Period",
+  title: "Personal Injury Time Limits in Scotland: The 3-Year Rule",
   description:
     "Understand the time limits for personal injury and medical negligence claims in Scotland. The three year rule, date of knowledge, exceptions for children and fatal claims.",
   alternates: { canonical: "/personal-injury-claim-time-limits-scotland" },
   openGraph: {
-    title: "Personal Injury Claim Time Limits Scotland | Three Year Limitation Period",
+    title: "Personal Injury Time Limits in Scotland: The 3-Year Rule",
     description: "Time limits for personal injury claims in Scotland. Three year rule, date of knowledge, children and fatal claims.",
     url: "/personal-injury-claim-time-limits-scotland",
   },

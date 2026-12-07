@@ -4,7 +4,7 @@ import { LOCATION_EXTRAS } from "@/data/locationLocalContent";
 
 export const metadata: Metadata = {
   title: "Aberdeen Accident Claims | Personal Injury Claim Information",
-  description: "Information on personal injury, offshore accident, workplace and medical negligence claims in Aberdeen: courts, time limits and next steps. General information, not legal advice.",
+  description: "Personal injury, offshore, workplace and medical negligence claims in Aberdeen: local courts, time limits and next steps. General information, not legal advice.",
   alternates: { canonical: "/aberdeen-accident-claims" },
   robots: { index: true, follow: true },
 };

@@ -2,12 +2,12 @@ import type { Metadata } from "next";
 import ClaimPageTemplate from "@/components/ClaimPageTemplate";
 
 export const metadata: Metadata = {
-  title: "Contributory Negligence in Road Accidents Scotland — Can I Still Claim?",
+  title: "Partly to Blame for a Road Accident in Scotland? Can I Claim?",
   description:
-    "Partly to blame for a road accident in Scotland? Information on contributory negligence, apportionment of liability and how a share of blame affects your compensation. Information only, not legal advice.",
+    "Partly to blame for a road accident in Scotland? How contributory negligence and apportionment of liability reduce compensation. Information only, not legal advice.",
   alternates: { canonical: "/contributory-negligence-road-accident-scotland" },
   openGraph: {
-    title: "Contributory Negligence in Road Accidents Scotland — Can I Still Claim?",
+    title: "Partly to Blame for a Road Accident in Scotland? Can I Claim?",
     description: "Partly at fault for a road accident in Scotland? Contributory negligence explained. Information only, not legal advice.",
     url: "/contributory-negligence-road-accident-scotland",
   },

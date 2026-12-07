@@ -2,12 +2,12 @@ import type { Metadata } from "next";
 import ClaimPageTemplate from "@/components/ClaimPageTemplate";
 
 export const metadata: Metadata = {
-  title: "Occupational Asthma Claims Scotland — Work-Induced Asthma Compensation",
+  title: "Occupational Asthma Claims in Scotland: Asthma From Work",
   description:
-    "Developed asthma through work in Scotland? Information on occupational asthma claims, sensitisers, employer duties and industrial disease compensation. Information only, not legal advice.",
+    "Developed asthma through work in Scotland? Occupational asthma claims, sensitisers, employer duties and industrial disease compensation. Information only.",
   alternates: { canonical: "/occupational-asthma-claims-scotland" },
   openGraph: {
-    title: "Occupational Asthma Claims Scotland — Work-Induced Asthma Compensation",
+    title: "Occupational Asthma Claims in Scotland: Asthma From Work",
     description: "Occupational asthma claim in Scotland. Industrial disease compensation  Information only.",
     url: "/occupational-asthma-claims-scotland",
   },

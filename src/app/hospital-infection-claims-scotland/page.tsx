@@ -2,12 +2,12 @@ import type { Metadata } from "next";
 import ClaimPageTemplate from "@/components/ClaimPageTemplate";
 
 export const metadata: Metadata = {
-  title: "Hospital Infection Claims Scotland — MRSA, C. diff & HAI Compensation",
+  title: "Hospital Infection Claims in Scotland: MRSA and C. diff",
   description:
     "Hospital-acquired infection claim in Scotland? MRSA, C. difficile, surgical site infection and HAI compensation. NHS negligence. Information only.",
   alternates: { canonical: "/hospital-infection-claims-scotland" },
   openGraph: {
-    title: "Hospital Infection Claims Scotland — MRSA, C. diff & HAI Compensation",
+    title: "Hospital Infection Claims in Scotland: MRSA and C. diff",
     description: "Hospital infection claim in Scotland — MRSA, C. diff, surgical site infection. Information only, not legal advice.",
     url: "/hospital-infection-claims-scotland",
   },

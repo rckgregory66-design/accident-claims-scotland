@@ -9,7 +9,7 @@ import { SITE } from "@/data/siteConfig";
 export const metadata: Metadata = {
   title: "Scotland Personal Injury Statistics — Official Data & Figures",
   description:
-    "Key statistics on workplace injuries, road casualties, clinical negligence, criminal injuries and industrial disease in Scotland. All figures drawn from official government and public-body sources.",
+    "Scotland's workplace injury, road casualty, clinical negligence, criminal injury and industrial disease statistics, all from official public sources.",
   alternates: { canonical: `${SITE.url}/scotland-personal-injury-statistics` },
   openGraph: {
     title: "Scotland Personal Injury Statistics — Official Data & Figures",

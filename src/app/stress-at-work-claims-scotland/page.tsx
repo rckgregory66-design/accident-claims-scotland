@@ -2,12 +2,12 @@ import type { Metadata } from "next";
 import ClaimPageTemplate from "@/components/ClaimPageTemplate";
 
 export const metadata: Metadata = {
-  title: "Stress at Work Claims Scotland — Psychiatric Injury & Work-Related Stress",
+  title: "Stress at Work Claims in Scotland: Psychiatric Injury",
   description:
-    "Work-related stress, anxiety and psychiatric injury claims in Scotland. Employer duties, foreseeability, time limits and compensation for psychological injury at work. Information only, not legal advice.",
+    "Work-related stress and psychiatric injury claims in Scotland: employer duties, foreseeability, time limits and compensation. Information only, not legal advice.",
   alternates: { canonical: "/stress-at-work-claims-scotland" },
   openGraph: {
-    title: "Stress at Work Claims Scotland — Psychiatric Injury & Work-Related Stress",
+    title: "Stress at Work Claims in Scotland: Psychiatric Injury",
     description: "Psychiatric injury at work in Scotland? Information on stress claims. Information only, not legal advice.",
     url: "/stress-at-work-claims-scotland",
   },

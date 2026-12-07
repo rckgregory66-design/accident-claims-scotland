@@ -2,12 +2,12 @@ import type { Metadata } from "next";
 import ClaimPageTemplate from "@/components/ClaimPageTemplate";
 
 export const metadata: Metadata = {
-  title: "Occupational Dermatitis Claims Scotland — Skin Disease at Work Compensation",
+  title: "Occupational Dermatitis Claims in Scotland: Skin Disease",
   description:
-    "Developed occupational dermatitis or contact dermatitis through work in Scotland? Information on industrial skin disease claims, COSHH duties and compensation. Information only, not legal advice.",
+    "Developed contact dermatitis through work in Scotland? Industrial skin disease claims, COSHH duties and compensation. Information only, not legal advice.",
   alternates: { canonical: "/occupational-dermatitis-claims-scotland" },
   openGraph: {
-    title: "Occupational Dermatitis Claims Scotland — Skin Disease at Work Compensation",
+    title: "Occupational Dermatitis Claims in Scotland: Skin Disease",
     description: "Occupational skin disease claim in Scotland. Contact dermatitis, industrial disease. Information only, not legal advice.",
     url: "/occupational-dermatitis-claims-scotland",
   },

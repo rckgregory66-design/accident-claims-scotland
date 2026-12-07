@@ -2,12 +2,12 @@ import type { Metadata } from "next";
 import ClaimPageTemplate from "@/components/ClaimPageTemplate";
 
 export const metadata: Metadata = {
-  title: "Industrial Disease Claims Scotland — Occupational Illness Compensation",
+  title: "Industrial Disease Claims in Scotland: Occupational Illness",
   description:
     "Work-related illness claims in Scotland: asbestos, mesothelioma, industrial deafness, vibration white finger, COPD. Time limit runs from diagnosis. Information only.",
   alternates: { canonical: "/industrial-disease-claims-scotland" },
   openGraph: {
-    title: "Industrial Disease Claims Scotland — Occupational Illness Compensation",
+    title: "Industrial Disease Claims in Scotland: Occupational Illness",
     description: "Work-related illness claims in Scotland. Information only, not legal advice.",
     url: "/industrial-disease-claims-scotland",
   },

@@ -4,7 +4,7 @@ import ClaimPageTemplate from "@/components/ClaimPageTemplate";
 export const metadata: Metadata = {
   title: "Accident at Work Claims Scotland — Work Injury Compensation",
   description:
-    "Injured at work in Scotland? Information on employer negligence claims, RIDDOR, manual handling, falls and equipment failures under Scots law. Information only, not legal advice.",
+    "Injured at work in Scotland? Employer negligence claims, RIDDOR, manual handling, falls and faulty equipment under Scots law. Information only, not legal advice.",
   alternates: { canonical: "/accident-at-work-claims-scotland" },
   openGraph: {
     title: "Accident at Work Claims Scotland — Work Injury Compensation",

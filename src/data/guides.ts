@@ -12,7 +12,7 @@ export const guides: Guide[] = [
   {
     slug: "personal-injury-claim-time-limit-scotland",
     title: "How Long Do I Have to Make a Personal Injury Claim in Scotland?",
-    description: "Everything you need to know about the three-year time limit for personal injury claims in Scotland — including exceptions for children, industrial disease and medical negligence.",
+    description: "The three-year time limit for personal injury claims in Scotland, and the exceptions for children, industrial disease and medical negligence.",
     category: "General Advice",
     datePublished: "2025-01-15",
     dateModified: "2026-06-01",
@@ -56,8 +56,8 @@ export const guides: Guide[] = [
   },
   {
     slug: "industrial-disease-delayed-symptoms-scotland",
-    title: "Industrial Disease Claims in Scotland: Delayed Symptoms and Evidence",
-    description: "How the 'date of knowledge' time limit works for industrial disease claims in Scotland — asbestos, hearing loss, vibration and other occupational conditions that develop years later.",
+    title: "Industrial Disease in Scotland: Delayed Symptoms and Evidence",
+    description: "How the 'date of knowledge' time limit works for industrial disease claims in Scotland: asbestos, hearing loss, vibration and conditions that appear years later.",
     category: "Industrial Disease",
     datePublished: "2025-02-15",
     dateModified: "2026-06-01",
@@ -255,7 +255,7 @@ export const guides: Guide[] = [
   {
     slug: "cycling-accident-claims-scotland",
     title: "Cycling Accident Claim Guide Scotland: Evidence and Helmets",
-    description: "Evidence to keep after a cycling accident in Scotland: bike and camera footage, road defects, helmet arguments and identifying who is responsible. See the main cycling claims page for the overview.",
+    description: "Evidence to keep after a cycling accident in Scotland: bike and camera footage, road defects, helmet arguments and identifying who is responsible.",
     category: "Road Accidents",
     datePublished: "2025-10-01",
     dateModified: "2026-10-29",
@@ -264,7 +264,7 @@ export const guides: Guide[] = [
   {
     slug: "motorcycle-accident-claims-scotland",
     title: "Motorcycle Accident Claim Guide Scotland: Filtering and Evidence",
-    description: "Evidence and liability issues in Scottish motorcycle claims: filtering, junction collisions, preserving the bike and helmet, and serious-injury losses. See the main motorcycle claims page for the overview.",
+    description: "Evidence and liability in Scottish motorcycle claims: filtering, junction collisions, preserving the bike and helmet, and serious-injury losses.",
     category: "Road Accidents",
     datePublished: "2025-10-10",
     dateModified: "2026-10-29",

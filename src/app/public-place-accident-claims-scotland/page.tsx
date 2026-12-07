@@ -4,7 +4,7 @@ import ClaimPageTemplate from "@/components/ClaimPageTemplate";
 export const metadata: Metadata = {
   title: "Public Place Accident Claims Scotland — Slips, Trips & Falls",
   description:
-    "Injured in a public place in Scotland? Information on claims for slips, trips and falls in supermarkets, pavements, shops and public buildings. Information only, not legal advice.",
+    "Injured in a public place in Scotland? Claims for slips, trips and falls on pavements and in supermarkets, shops and public buildings. Information only.",
   alternates: { canonical: "/public-place-accident-claims-scotland" },
   openGraph: {
     title: "Public Place Accident Claims Scotland — Slips, Trips & Falls",

@@ -2,12 +2,12 @@ import type { Metadata } from "next";
 import ClaimPageTemplate from "@/components/ClaimPageTemplate";
 
 export const metadata: Metadata = {
-  title: "Manual Handling Injury Claims Scotland — Lifting & Carrying Injuries",
+  title: "Manual Handling Injury Claims in Scotland: Lifting Injuries",
   description:
-    "Injured by manual handling at work in Scotland? Information on employer duties, MHOR regulations, lifting injuries, back injuries and compensation. Information only, not legal advice.",
+    "Injured by manual handling at work in Scotland? Employer duties under the MHOR regulations, lifting and back injuries, and compensation. Information only.",
   alternates: { canonical: "/manual-handling-injury-claims-scotland" },
   openGraph: {
-    title: "Manual Handling Injury Claims Scotland — Lifting & Carrying Injuries",
+    title: "Manual Handling Injury Claims in Scotland: Lifting Injuries",
     description: "Manual handling injury at work in Scotland? Information only, not legal advice.",
     url: "/manual-handling-injury-claims-scotland",
   },

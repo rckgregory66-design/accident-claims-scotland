@@ -2,12 +2,12 @@ import type { Metadata } from "next";
 import ClaimPageTemplate from "@/components/ClaimPageTemplate";
 
 export const metadata: Metadata = {
-  title: "Domestic Abuse Injury Claims Scotland — CICA Compensation for Victims",
+  title: "Domestic Abuse Injury Claims in Scotland: CICA Compensation",
   description:
     "Injured through domestic abuse or violence in Scotland? Information on CICA criminal injury compensation for domestic abuse victims. Sensitive support. Information only.",
   alternates: { canonical: "/domestic-abuse-injury-claim-scotland" },
   openGraph: {
-    title: "Domestic Abuse Injury Claims Scotland — CICA Compensation for Victims",
+    title: "Domestic Abuse Injury Claims in Scotland: CICA Compensation",
     description: "Criminal injury compensation for domestic abuse victims in Scotland. Sensitive, confidential enquiry.",
     url: "/domestic-abuse-injury-claim-scotland",
   },
