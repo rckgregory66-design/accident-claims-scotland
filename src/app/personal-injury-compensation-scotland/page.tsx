@@ -3,12 +3,12 @@ import ClaimPageTemplate from "@/components/ClaimPageTemplate";
 import { CheckList } from "@/components/visual";
 
 export const metadata: Metadata = {
-  title: "Personal Injury Compensation Scotland | How Much Is My Claim Worth?",
+  title: "Personal Injury Compensation in Scotland: What's It Worth?",
   description:
-    "Understand what personal injury compensation covers in Scotland. Solatium, wage loss, medical costs, care needs and more. No amount is guaranteed. General information only, not a valuation or legal advice.",
+    "What personal injury compensation covers in Scotland: solatium, wage loss, medical costs and care. No amount is guaranteed. General information, not a valuation.",
   alternates: { canonical: "/personal-injury-compensation-scotland" },
   openGraph: {
-    title: "Personal Injury Compensation Scotland | How Much Is My Claim Worth?",
+    title: "Personal Injury Compensation in Scotland: What's It Worth?",
     description: "What personal injury compensation covers in Scotland. No amount is guaranteed. General information only, not a valuation or legal advice.",
     url: "/personal-injury-compensation-scotland",
   },

@@ -4,7 +4,7 @@ import ClaimPageTemplate from "@/components/ClaimPageTemplate";
 export const metadata: Metadata = {
   title: "Self-Employed Injury Claims Scotland — Contractors & Freelancers",
   description:
-    "Injured as a self-employed worker in Scotland? Information on claiming against site owners, contractors and occupiers. Rights for sole traders, contractors and gig workers. Information only, not legal advice.",
+    "Injured while self-employed in Scotland? Claims against site owners, contractors and occupiers for sole traders and gig workers. Information only, not legal advice.",
   alternates: { canonical: "/self-employed-injury-claims-scotland" },
   openGraph: {
     title: "Self-Employed Injury Claims Scotland — Contractors & Freelancers",

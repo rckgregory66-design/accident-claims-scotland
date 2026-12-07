@@ -4,7 +4,7 @@ import ClaimPageTemplate from "@/components/ClaimPageTemplate";
 export const metadata: Metadata = {
   title: "School Accident Claims Scotland — Child Injury Compensation",
   description:
-    "Child injured at school in Scotland? Information on school accident claims, duty of care, playground injuries, sports injuries and claiming on behalf of a child. Information only, not legal advice.",
+    "Child injured at school in Scotland? School duty of care, playground and sports injuries, and claiming on a child's behalf. Information only, not legal advice.",
   alternates: { canonical: "/school-accident-claims-scotland" },
   openGraph: {
     title: "School Accident Claims Scotland — Child Injury Compensation",

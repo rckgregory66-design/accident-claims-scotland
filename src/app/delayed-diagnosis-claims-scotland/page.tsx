@@ -2,12 +2,12 @@ import type { Metadata } from "next";
 import ClaimPageTemplate from "@/components/ClaimPageTemplate";
 
 export const metadata: Metadata = {
-  title: "Delayed Diagnosis Claims Scotland — Medical Negligence Compensation",
+  title: "Delayed Diagnosis Claims in Scotland: Medical Negligence",
   description:
-    "Delayed or missed diagnosis in Scotland? Information on medical negligence claims for late cancer diagnosis, missed conditions and failure to refer. Information on the three-year time limit.",
+    "Delayed or missed diagnosis in Scotland? Medical negligence claims for late cancer diagnosis, missed conditions and failure to refer, and the three-year time limit.",
   alternates: { canonical: "/delayed-diagnosis-claims-scotland" },
   openGraph: {
-    title: "Delayed Diagnosis Claims Scotland — Medical Negligence Compensation",
+    title: "Delayed Diagnosis Claims in Scotland: Medical Negligence",
     description: "Delayed diagnosis medical negligence claim in Scotland. Information only.",
     url: "/delayed-diagnosis-claims-scotland",
   },

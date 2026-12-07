@@ -2,12 +2,12 @@ import type { Metadata } from "next";
 import ClaimPageTemplate from "@/components/ClaimPageTemplate";
 
 export const metadata: Metadata = {
-  title: "Shop Accident Claims Scotland — Retail Premises Injury Compensation",
+  title: "Shop Accident Claims in Scotland: Injured in a Store",
   description:
-    "Injured in a shop or retail premises in Scotland? Information on occupiers' liability, slips, falling goods, cluttered aisles and retail accident claims. Information only, not legal advice.",
+    "Injured in a shop in Scotland? Occupiers' liability, slips, falling goods, cluttered aisles and retail accident claims. Information only, not legal advice.",
   alternates: { canonical: "/shop-accident-claims-scotland" },
   openGraph: {
-    title: "Shop Accident Claims Scotland — Retail Premises Injury Compensation",
+    title: "Shop Accident Claims in Scotland: Injured in a Store",
     description: "Shop or retail accident claim in Scotland? Occupiers' liability  Information only.",
     url: "/shop-accident-claims-scotland",
   },

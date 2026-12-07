@@ -5,7 +5,7 @@ import { CheckList, MoreDetail } from "@/components/visual";
 export const metadata: Metadata = {
   title: "No Win No Fee Scotland | How Solicitors' Funding Works",
   description:
-    "How no win, no fee funding works in Scotland: success fees, disbursements, ATE insurance and what you pay if you win or lose. Not legal advice; enquiry form is free, no obligation.",
+    "How no win, no fee funding works in Scotland: success fees, outlays, ATE insurance and what you pay if you win or lose. Not legal advice; free enquiry form.",
   alternates: { canonical: "/no-win-no-fee-solicitors-scotland" },
   openGraph: {
     title: "No Win No Fee Scotland | How Solicitors' Funding Works",

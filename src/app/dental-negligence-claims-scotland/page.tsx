@@ -4,7 +4,7 @@ import ClaimPageTemplate from "@/components/ClaimPageTemplate";
 export const metadata: Metadata = {
   title: "Dental Negligence Claims Scotland — Dentist Compensation Claims",
   description:
-    "Dental negligence claim in Scotland? Information on negligent dental treatment, nerve damage, incorrect extractions, failed implants and crowns. Information on the three-year time limit.",
+    "Dental negligence in Scotland: claims for negligent treatment, nerve damage, wrong extractions, failed implants and crowns, and the three-year time limit.",
   alternates: { canonical: "/dental-negligence-claims-scotland" },
   openGraph: {
     title: "Dental Negligence Claims Scotland — Dentist Compensation Claims",

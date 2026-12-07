@@ -7,7 +7,7 @@ const CHILD = "/criminal-injury-compensation-scotland";
 export const metadata: Metadata = {
   title: "Criminal Injury Compensation Scotland — CICA Claims Guide",
   description:
-    "Criminal injury compensation for victims of violence in Scotland. CICA tariff scheme, eligibility, two-year time limit, and what to do if compensation is refused. Information only, not legal advice.",
+    "Criminal injury compensation for victims of violence in Scotland: the CICA tariff scheme, eligibility, the two-year time limit and refused claims. Information only.",
   alternates: { canonical: "/criminal-injury-compensation-scotland" },
   openGraph: {
     title: "Criminal Injury Compensation Scotland — CICA Claims Guide",

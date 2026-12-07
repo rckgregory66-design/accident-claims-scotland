@@ -2,12 +2,12 @@ import type { Metadata } from "next";
 import ClaimPageTemplate from "@/components/ClaimPageTemplate";
 
 export const metadata: Metadata = {
-  title: "Serious Injury Claims Scotland — Brain, Spinal & Catastrophic Injury",
+  title: "Serious Injury Claims in Scotland: Brain and Spinal Injury",
   description:
-    "Information on serious and catastrophic injury claims in Scotland: brain injury, spinal cord injury, amputation, burns and fatal accidents. Sensitive support. Information only.",
+    "Serious and catastrophic injury claims in Scotland: brain injury, spinal cord injury, amputation, burns and fatal accidents. Information only, not legal advice.",
   alternates: { canonical: "/serious-injury-claims-scotland" },
   openGraph: {
-    title: "Serious Injury Claims Scotland — Brain, Spinal & Catastrophic Injury",
+    title: "Serious Injury Claims in Scotland: Brain and Spinal Injury",
     description: "Information on serious injury claims in Scotland: brain injury, spinal injury, amputation and fatal accident claims.",
     url: "/serious-injury-claims-scotland",
   },

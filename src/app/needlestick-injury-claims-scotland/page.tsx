@@ -4,7 +4,7 @@ import ClaimPageTemplate from "@/components/ClaimPageTemplate";
 export const metadata: Metadata = {
   title: "Needlestick Injury Claims Scotland — Healthcare Worker Claims",
   description:
-    "Needlestick injury at work in Scotland? Information on employer duties, sharps regulations, blood-borne virus risk and compensation for healthcare and other workers. Information only, not legal advice.",
+    "Needlestick injury at work in Scotland? Employer duties, the sharps regulations, blood-borne virus risk and compensation for healthcare workers. Information only.",
   alternates: { canonical: "/needlestick-injury-claims-scotland" },
   openGraph: {
     title: "Needlestick Injury Claims Scotland — Healthcare Worker Claims",

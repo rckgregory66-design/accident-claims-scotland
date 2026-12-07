@@ -18,7 +18,7 @@ import CallbackForm from "@/components/CallbackForm";
 export const metadata: Metadata = {
   title: "Accident Claims Scotland | Personal Injury Claims and Time Limits",
   description:
-    "Personal injury and accident claims in Scotland: the three-year time limit, evidence, no win no fee funding and compensation. Plain-English guidance on Scots law. Not a law firm.",
+    "Personal injury claims in Scotland: the three-year time limit, evidence, no win no fee funding and compensation. Plain-English Scots law guidance. Not a law firm.",
   alternates: { canonical: "/" },
 };
 
