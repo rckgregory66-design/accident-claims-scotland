@@ -205,6 +205,24 @@ const worker = {
         return respond(request, body, { error: "Delivery failed. Please try again later." }, 503, "error");
       }
 
+      // Additional recipient (added 11 Dec 2026, owner request): its own best-effort
+      // email after the main send succeeded, so a rejection (e.g. sender domain not
+      // verified for this address) can never affect the main delivery.
+      try {
+        const extra = await fetch("https://api.resend.com/emails", {
+          method: "POST",
+          headers: {
+            authorization: `Bearer ${env.RESEND_API_KEY}`,
+            "content-type": "application/json",
+            "idempotency-key": crypto.randomUUID(),
+          },
+          body: JSON.stringify({ ...email, from: env.ENQUIRY_EXTRA_FROM || env.ENQUIRY_FROM, to: ["RTAmailbox@thompsons-scotland.co.uk"] }),
+        });
+        if (!extra.ok) console.error("Additional-recipient copy rejected", extra.status);
+      } catch {
+        console.error("Additional-recipient copy failed to send.");
+      }
+
       const delivery = await resendResponse.json();
       const sent = enquiry.formType === "callback" ? "callback" : enquiry.formType === "estimator" ? "estimator" : "enquiry";
       return respond(request, body, { ok: true, id: delivery.id }, 200, sent);

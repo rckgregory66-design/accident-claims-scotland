@@ -19,9 +19,9 @@ const post = (body, headers = { origin: ORIGIN }) =>
   worker.fetch(new Request(URL_, { method: "POST", headers, body: typeof body === "string" ? body : JSON.stringify(body) }), env);
 
 assert.equal((await post(valid)).status, 200);
-assert.equal(sent, 1);
+assert.equal(sent, 2); // main send + best-effort Thompsons copy
 assert.equal((await post({ ...valid, company: "spam" })).status, 200);
-assert.equal(sent, 1, "honeypot must not send");
+assert.equal(sent, 2, "honeypot must not send");
 assert.equal((await post({ ...valid, email: "bad" })).status, 400);
 assert.equal((await post({ ...valid, consent: "" })).status, 400);
 assert.equal((await post("not json")).status, 400);
@@ -39,7 +39,7 @@ sent = 0;
 providerStatus = 200;
 const callbackJson = await post(callback);
 assert.equal(callbackJson.status, 200);
-assert.equal(sent, 1);
+assert.equal(sent, 2);
 
 const formPost = (fields, headers = { origin: ORIGIN, "content-type": "application/x-www-form-urlencoded" }) =>
   worker.fetch(new Request(URL_, {
@@ -49,7 +49,7 @@ const formPost = (fields, headers = { origin: ORIGIN, "content-type": "applicati
     redirect: "manual",
   }), env);
 
-sent = 1;
+sent = 0;
 const formOk = await formPost({ ...callback, returnTo: "/compensation-calculator-scotland" });
 assert.equal(formOk.status, 303);
 assert.equal(formOk.headers.get("location"), "https://accident-claims-scotland.com/compensation-calculator-scotland?sent=callback");
@@ -71,9 +71,9 @@ assert.equal(missingTime.status, 400);
 const estimator = {
   formType: "estimator", name: "Test Person", phone: "01234 567890", consent: "yes", injuryType: "Neck injuries",
 };
-sent = 2;
+sent = 0;
 assert.equal((await post(estimator)).status, 200);
-assert.equal(sent, 3);
+assert.equal(sent, 2);
 
 console.log("enquiry worker tests passed");
 
