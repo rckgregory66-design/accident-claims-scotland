@@ -2,12 +2,12 @@ import type { Metadata } from "next";
 import ClaimPageTemplate from "@/components/ClaimPageTemplate";
 
 export const metadata: Metadata = {
-  title: "Stress at Work Claims in Scotland: Psychiatric Injury",
+  title: "Stress at Work Claims Scotland: Proof and Compensation",
   description:
     "Work-related stress and psychiatric injury claims in Scotland: employer duties, foreseeability, time limits and compensation. Information only, not legal advice.",
   alternates: { canonical: "/stress-at-work-claims-scotland" },
   openGraph: {
-    title: "Stress at Work Claims in Scotland: Psychiatric Injury",
+    title: "Stress at Work Claims Scotland: Proof and Compensation",
     description: "Psychiatric injury at work in Scotland? Information on stress claims. Information only, not legal advice.",
     url: "/stress-at-work-claims-scotland",
   },
@@ -40,6 +40,11 @@ const faqs = [
       "Yes. If bullying or harassment in the workplace caused a recognised psychiatric illness, you may have a claim against your employer for failing to prevent or address the behaviour. This may also engage the Protection from Harassment Act 1997 if the conduct was a course of conduct causing you alarm or distress.",
   },
   {
+    question: "What is the average payout for stress at work in Scotland?",
+    answer:
+      "There is no standard payout, and we do not quote an average. An award depends on the medical evidence. It usually has two parts: solatium, for the illness and its effect on your life, and patrimonial loss, such as lost earnings and the cost of treatment. A short illness with full recovery is valued very differently from one that ends a career.",
+  },
+  {
     question: "What is the time limit for a work stress claim in Scotland?",
     answer:
       "The general time limit is three years from the date of knowledge — typically when you knew (or ought to have known) that your psychiatric condition was caused by your work. For many stress-related conditions, this runs from diagnosis. Seek advice promptly as these cases are complex.",
@@ -50,7 +55,7 @@ export default function StressAtWorkPage() {
   return (
     <ClaimPageTemplate
       metaUrl="/stress-at-work-claims-scotland"
-      dateModified="2026-09-18"
+      dateModified="2026-12-14"
       breadcrumbs={[
         { label: "Accident at Work Claims Scotland", href: "/accident-at-work-claims-scotland" },
         { label: "Stress at Work Claims Scotland" },

@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import ClaimPageTemplate from "@/components/ClaimPageTemplate";
 
 export const metadata: Metadata = {
-  title: "School Accident Claims Scotland — Child Injury Compensation",
+  title: "Accident at School Claims Scotland: A Parent's Guide",
   description:
-    "Child injured at school in Scotland? School duty of care, playground and sports injuries, and claiming on a child's behalf. Information only, not legal advice.",
+    "Child hurt at school in Scotland? What to do first, who the claim is against, time limits and what has to be proved. Information only, not legal advice.",
   alternates: { canonical: "/school-accident-claims-scotland" },
   openGraph: {
     title: "School Accident Claims Scotland — Child Injury Compensation",
@@ -50,7 +50,7 @@ export default function SchoolAccidentPage() {
   return (
     <ClaimPageTemplate
       metaUrl="/school-accident-claims-scotland"
-      dateModified="2026-09-18"
+      dateModified="2026-12-14"
       breadcrumbs={[
         { label: "Public Place Accident Claims Scotland", href: "/public-place-accident-claims-scotland" },
         { label: "School Accident Claims Scotland" },
@@ -81,6 +81,18 @@ export default function SchoolAccidentPage() {
             "School trip accidents — inadequate planning, supervision or safety assessment",
             "Corridor and staircase accidents — defective flooring, inadequate lighting",
             "Bullying-related injuries — where the school failed to address known bullying",
+          ],
+        },
+        {
+          heading: "How to Claim for an Accident at School: First Steps",
+          content: "If your child has been hurt at school in Scotland, these steps help whether or not you go on to claim:",
+          list: [
+            "Get your child medical attention and keep a note of what was said and done",
+            "Ask the school to record the accident and ask for a copy of what it recorded",
+            "Photograph the place or equipment and the injury, and note the date, time and any witnesses",
+            "Write down your child's account in their own words while it is fresh",
+            "Ask for the records held about your child using a subject access request (see the ICO link below)",
+            "Speak to a solicitor, who can check whether there was a failure of reasonable care. An accident alone is not enough",
           ],
         },
         {
@@ -118,6 +130,7 @@ export default function SchoolAccidentPage() {
       locationClaimType="school accident claims"
       faqs={faqs}
       authoritativeSources={[
+        { label: "ICO — getting copies of your information (subject access request)", url: "https://ico.org.uk/for-the-public/getting-copies-of-your-information-subject-access-request/" },
         { label: "Occupiers' Liability (Scotland) Act 1960 — premises duty of care", url: "https://www.legislation.gov.uk/ukpga/1960/30/contents" },
         { label: "Prescription and Limitation (Scotland) Act 1973 — time limits including for children", url: "https://www.legislation.gov.uk/ukpga/1973/52/contents" },
         { label: "BS EN 1176 — playground equipment safety standards", url: "https://www.bsigroup.com/en-GB/standards/bs-en-1176/" },
