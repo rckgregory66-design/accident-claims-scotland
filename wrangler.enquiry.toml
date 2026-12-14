@@ -5,3 +5,6 @@ workers_dev = true
 
 [vars]
 ENQUIRY_FROM = "Accident Claims Scotland <onboarding@resend.dev>"
+# Sender for the separate third-party copy (Thompsons). Must be on a domain verified in
+# Resend: accident-claims-scotland.com already sends the PICS enquiries. Main send unchanged.
+ENQUIRY_EXTRA_FROM = "Accident Claims Scotland <enquiries@accident-claims-scotland.com>"
